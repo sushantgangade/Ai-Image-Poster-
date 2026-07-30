@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "AI Image Poster",
+    "slug": "ai-image-poster",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.example.aiimageposter",
+      "permissions": ["INTERNET"]
+    }
+  }
+}
